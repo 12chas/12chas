@@ -1,16 +1,69 @@
-## Hi there 👋
+# 👋 Hola, soy Brayan Chalate
 
-<!--
-**12chas/12chas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=00F7FF\&size=25\&center=true\&vCenter=true\&width=600\&lines=Data+Analyst;SQL+%7C+Python+%7C+Power+BI;Transformando+datos+en+decisiones;Apasionado+por+los+datos)
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎯 Sobre mí
+
+💻 Ingeniero en Sistemas enfocado en **Análisis de Datos**
+📊 Me especializo en transformar datos en información útil para la toma de decisiones
+🚀 En constante aprendizaje en el mundo del Data Analytics
+
+---
+
+## 🚀 Tecnologías y Herramientas
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=python,mysql,cs,dotnet" />
+
+</p>
+
+* 🐍 Python (Pandas, NumPy)
+* 🗄️ SQL Server / MySQL
+* 📊 Power BI / Excel
+* ⚙️ ETL y limpieza de datos
+
+---
+
+## 📊 Estadísticas de GitHub
+
+<p align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=12chas&show_icons=true&theme=tokyonight" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=12chas&layout=compact&theme=tokyonight" />
+
+</p>
+
+---
+
+## 🔥 Proyectos Destacados
+
+📊 **Análisis de ventas con Python**
+📉 **Dashboard interactivo en Power BI**
+🧠 **Predicción de datos con Machine Learning**
+🗄️ **Consultas avanzadas con SQL**
+
+---
+
+## 📈 Actividad
+
+![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=12chas\&theme=tokyo-night)
+
+---
+
+## 🐍 Contribuciones
+
+![Snake animation](https://github.com/Platane/snk/raw/output/github-contribution-grid-snake.svg)
+
+---
+
+## 🌐 Conecta conmigo
+
+📧 Email: (tu correo)
+💼 LinkedIn: (tu perfil)
+
+---
+
+⭐ “Los datos no mienten, pero necesitan a alguien que los interprete”
